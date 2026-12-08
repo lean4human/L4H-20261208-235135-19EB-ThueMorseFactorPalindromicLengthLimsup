@@ -9,5 +9,36 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-235135-19EB-ThueMorseFactorPalindromicLengthLimsup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $t=t_0t_1\\cdots$ be the Thue–Morse word beginning with $a$, the fixed point of $a\\mapsto ab$, $b\\mapsto ba$. For a finite word $w$, let $|w|_{\\mathrm{pal}}$ be the least number of nonempty palindromes whose concatenation is $w$. For each $n$, set $\\operatorname{PL}_t(n)=\\max_{i\\ge 0}|t_it_{i+1}\\cdots t_{i+n-1}|_{\\mathrm{pal}}$. Does the conjectured equality hold?\n$$\n\\limsup_{n\\to\\infty}\\frac{\\operatorname{PL}_t(n)}{\\ln n}=\\frac{3}{\\ln 4}.\n$$",
+          "title": "Ambrož–Kadlec–Masáková–Pelantová conjecture on the palindromic-length limsup for Thue–Morse factors",
+          "value": "The equality would determine the sharp logarithmic growth constant for the worst palindromic length among factors of each exact length in the Thue–Morse word."
+        },
+        "zh": {
+          "statement": "设 $t=t_0t_1\\cdots$ 为以 $a$ 开头的 Thue–Morse 词，即替换 $a\\mapsto ab$、$b\\mapsto ba$ 的不动点。对有限词 $w$，记 $|w|_{\\mathrm{pal}}$ 为按顺序拼接成 $w$ 所需的非空回文段的最少个数。对每个 $n$，令 $\\operatorname{PL}_t(n)=\\max_{i\\ge 0}|t_it_{i+1}\\cdots t_{i+n-1}|_{\\mathrm{pal}}$。下述猜想是否成立？\n$$\n\\limsup_{n\\to\\infty}\\frac{\\operatorname{PL}_t(n)}{\\ln n}=\\frac{3}{\\ln 4}.\n$$",
+          "title": "Ambrož、Kadlec、Masáková 与 Pelantová 关于 Thue–Morse 词因子回文长度上极限的猜想",
+          "value": "该等式将确定 Thue–Morse 词中每个给定长度的因子所能达到的最大回文长度的精确对数增长常数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Petr Ambrož",
+          "Ondřej Kadlec",
+          "Zuzana Masáková",
+          "Edita Pelantová"
+        ],
+        "locator": "arXiv:1812.00711v2, §4, PDF p. 10, the final Thue–Morse paragraph and display headed by “This leads us to conjecture that”, with numerator 3 on the right. The maximum defining PL_t is in §1, PDF p. 2.",
+        "path": "README.md",
+        "prior_credit": "Ambrož, Kadlec, Masáková and Pelantová give the morphism upper bound in Proposition 9. Anna E. Frid proves the exact prefix limsup 3/(4 ln 2) in Corollary 16 of her 2019 paper. This gives an all-factor lower bound by taking start zero. Applying Proposition 9 to powers of the square Thue–Morse substitution and using Frid's estimate on prefixes of those images gives the all-factor upper bound 3/ln 4. Shuo Li's arXiv:1907.12543v1, §3, Propositions 1–2, gives exact prefix calculations for a class including the Thue–Morse word.",
+        "revision": "9908774ce095cc7274105877a1c17c58b6cdacb2",
+        "sha256": "20f8eda1e384ff5c4b9056bf973b0bbe95118912dffba61eed5b7bd30f5d613f"
+      },
+      "state": "preparing",
+      "target_digest": "d56d063083219f4e17308be3cedb40dbb0a1472127483cc2c42bc2bbb1a685c9"
+    }
+  }
 }
