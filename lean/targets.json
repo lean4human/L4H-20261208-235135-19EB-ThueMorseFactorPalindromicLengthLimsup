@@ -24,6 +24,30 @@
           "value": "该等式将确定 Thue–Morse 词中每个给定长度的因子所能达到的最大回文长度的精确对数增长常数。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty word has cost zero. Lean division at n = 0 or 1 is immaterial along Filter.atTop.",
+        "correspondence": {
+          "conclusion": "The normalized maximum has upper limit exactly 3/ln 4.",
+          "correspondence": "Binary recursion gives the fixed point under false = a and true = b. A mapped range gives the consecutive factor. Natural sInf and sSup realize the least factorization count and the attained maximum. The ratio and logarithms use real arithmetic.",
+          "definitions": "Thue–Morse is the a-start fixed point. Ordinary palindromic length is the least count of reversal-palindromic pieces. PL_t(n) is the maximum across all factors of length exactly n.",
+          "hypotheses": "Lengths are natural and all starting positions are allowed. The ratio is taken on the cofinal tail n ≥ 2.",
+          "reviewer": "site-review-D-9XmZk8QWftg--7CVFHQseBEEpzNt4i2kDKoyyoVEg",
+          "scope": "The factor maximum is for the Thue–Morse word. The companion §4 relation uses Fibonacci, and §6 compares ordinary and mixed palindromic costs for prefixes.",
+          "source_statement": "arXiv:1812.00711v2, §4, PDF p. 10, the final Thue–Morse paragraph and display headed by “This leads us to conjecture that”, with numerator 3 on the right. The maximum defining PL_t is in §1, PDF p. 2."
+        },
+        "dependencies": "arXiv:1812.00711v2, §1 p. 2, §2 p. 3, §3 p. 4 and §4 p. 10. Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 were used for the local compile.",
+        "domains": "Lengths and starting positions range over ℕ. Finite words and pieces are lists of two-letter values.",
+        "evidence": {
+          "audit_sha256": "3368e6cf662c2b6cacd3587ffa792193dadaa13a05d8d5072c100990a38cb324",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b03a1edfa4af0e123aa5d3abab4e0195b11ae492fe5e24677aaf64518d8f77d8"
+        },
+        "nonvacuity": "Singleton pieces make every minimum feasible and give the bound by n. The zero start shows that every set of exact-length costs is nonempty.",
+        "preparer": "site-publication-9908774ce095cc7274105877a1c17c58b6cdacb2",
+        "reviewer": "site-review-D-9XmZk8QWftg--7CVFHQseBEEpzNt4i2kDKoyyoVEg",
+        "source_sha256": "20f8eda1e384ff5c4b9056bf973b0bbe95118912dffba61eed5b7bd30f5d613f",
+        "target_digest": "d56d063083219f4e17308be3cedb40dbb0a1472127483cc2c42bc2bbb1a685c9"
+      },
       "source": {
         "authors": [
           "Petr Ambrož",
@@ -37,7 +61,7 @@
         "revision": "9908774ce095cc7274105877a1c17c58b6cdacb2",
         "sha256": "20f8eda1e384ff5c4b9056bf973b0bbe95118912dffba61eed5b7bd30f5d613f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d56d063083219f4e17308be3cedb40dbb0a1472127483cc2c42bc2bbb1a685c9"
     }
   }
