@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero-indexed first letter is false, representing a.",
+      "clause": "thue-morse-word",
+      "conclusion": "The Lean letter function produces the same word under the two-letter coding.",
+      "definitions": "Appending an even binary digit preserves the previous parity, and appending an odd digit flips it. With false denoting a, this is exactly the fixed point of a ↦ ab, b ↦ ba.",
+      "dependencies": "arXiv:1812.00711v2, §3 Example 3 and §4 p. 10.",
+      "hypotheses": "The fixed point starts with a.",
+      "nonvacuity": "The binary recursion defines every letter and yields the source prefix abba.",
+      "quantifiers": "The fixed right-infinite word has one Boolean letter at each natural index.",
+      "scope_and_credit": "Section 4 uses the square of the same substitution, exchanging neither the alphabet nor the chosen start letter.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty list of pieces gives the empty word cost zero, matching the convention in §2.",
+      "clause": "palindromic-length",
+      "conclusion": "The Lean infimum is the actual least attainable ordinary palindromic length.",
+      "definitions": "Each piece is a nonempty reversal palindrome, and the number of pieces is minimized over feasible natural numbers.",
+      "dependencies": "arXiv:1812.00711v2, §2 p. 3. The natural-number minimum is attained in every nonempty subset.",
+      "hypotheses": "The input is a finite binary word.",
+      "nonvacuity": "The singleton-letter decomposition witnesses feasibility for each finite word.",
+      "quantifiers": "The minimum is over all finite lists of pieces concatenating to the entire word.",
+      "scope_and_credit": "The mixed cost allowing antipalindromes is a separate definition in §6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The range includes the zero-start prefix. At n = 0 it consists of the empty word score.",
+      "clause": "all-factors",
+      "conclusion": "The natural-number supremum is an attained maximum of the factor scores.",
+      "definitions": "The factor maps offsets 0 through n−1 to letters at start + offset. The score of each factor is its least number of palindrome pieces.",
+      "dependencies": "arXiv:1812.00711v2, §1 p. 2 and §2 p. 3.",
+      "hypotheses": "Every factor has exactly n consecutive letters.",
+      "nonvacuity": "Start zero provides a member of the score set, and singleton decompositions bound every score by n.",
+      "quantifiers": "For each natural n the range runs through every natural starting position.",
+      "scope_and_credit": "Frid’s prefix result bounds this maximum from below because the prefix occurs at start zero. It covers only that start.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Indices 0 and 1 are outside the cofinal tail and have no effect on the limsup.",
+      "clause": "logarithmic-limsup",
+      "conclusion": "The proposition is the equality of the exact upper limit to 3/ln 4.",
+      "definitions": "The maximum is cast to ℝ before division by the natural logarithm. The ratio and conjectured value embed into EReal for the limsup equality.",
+      "dependencies": "arXiv:1812.00711v2, §4 p. 10, concluding display after “This leads us to conjecture that”.",
+      "hypotheses": "On the cofinal tail n ≥ 2 the natural logarithm is positive.",
+      "nonvacuity": "The score is finite at every length. Proposition 9 gives an eventual logarithmic bound via the squared substitution. Frid’s prefix theorem gives a positive lower bound.",
+      "quantifiers": "The limsup runs along the natural lengths n tending to infinity.",
+      "scope_and_credit": "The exact all-factor equality is the four authors’ conjecture. Anna E. Frid’s Corollary 16 gives the exact prefix constant 3/(4 ln 2).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b03a1edfa4af0e123aa5d3abab4e0195b11ae492fe5e24677aaf64518d8f77d8",
+  "repository": "lean4human/L4H-20261208-235135-19EB-ThueMorseFactorPalindromicLengthLimsup",
+  "reviewer_operation": "site-review-D-9XmZk8QWftg--7CVFHQseBEEpzNt4i2kDKoyyoVEg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The English and Chinese contents agree with arXiv:1812.00711v2 on the fixed Thue–Morse word, the palindrome-only minimum, all starts at each exact length and the real logarithmic limsup equality at 3/ln 4. The stated author names and conjecture locator match the fixed preprint. The Lean extrema are attained by feasibility and boundedness, and finitely many omitted initial lengths do not affect the atTop limit.",
+  "source_digest": "20f8eda1e384ff5c4b9056bf973b0bbe95118912dffba61eed5b7bd30f5d613f",
+  "target_id": "proposition"
+}
